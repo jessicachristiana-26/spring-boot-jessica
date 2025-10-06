@@ -1,14 +1,14 @@
-package com.example.web_services_jessica.controller; // lokasi package tempat controller ini disimpan
+package com.example.web_services_jessica.controller;
 
-import com.example.web_services_jessica.model.Course; // import model Course
-import org.springframework.web.bind.annotation.*; // import semua anotasi untuk REST controller
+import com.example.web_services_jessica.model.Course;
+import org.springframework.web.bind.annotation.*;
 
-import java.util.ArrayList; // buat pakai list dinamis
-import java.util.List; // tipe data List
-import java.util.Optional; // buat handle data yang bisa null
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Optional;
 
-@RestController // menandakan kelas ini adalah REST controller (bisa handle request HTTP)
-@RequestMapping("/courses") // semua endpoint di kelas ini bakal diawali dengan "/courses"
+@RestController
+@RequestMapping("/courses")
 public class CourseController  {
 
     private List<Course> courses = new ArrayList<>(); // list buat nyimpen data course sementara (belum pake DB)
